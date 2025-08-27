@@ -1,9 +1,7 @@
 ## Hi there 👋
 
-<!--
-**rafeeedah/rafeeedah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
+I am Rafidah Khoirun Nisa'! I am currently an undergraduate student in Institute Technology Sepuluh Nopember, Surabaya. 
+<br> My current major in statistics so I have a big passion in data analysis and machine learning. 
 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
